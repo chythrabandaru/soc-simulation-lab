@@ -1,4 +1,5 @@
 # Enterprise SOC Simulation & Threat Detection Lab
+[![CI](https://github.com/chythrabandaru/soc-simulation-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/chythrabandaru/soc-simulation-lab/actions/workflows/ci.yml)
 
 > **Production-grade home lab SOC · MTTD under 4 minutes · 15+ MITRE ATT&CK-mapped detection rules · Zero missed SLAs**
 
